@@ -1,0 +1,27 @@
+# Environment
+.env
+*.env
+
+# API Keys - never commit these
+config_secrets.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data - don't commit PDFs or raw docs
+data/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
